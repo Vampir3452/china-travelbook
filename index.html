@@ -291,7 +291,7 @@ renderCatalog=function(){
           (cost.note?'<p class="place-note">'+esc(cost.note)+'</p>':'')+
           '<div class="links"><button type="button" class="favorite '+(fav.has(p.id)?'selected':'')+'" data-fav="'+p.id+
           '" aria-pressed="'+fav.has(p.id)+'" onclick="toggleFav(\''+p.id+'\')">'+(fav.has(p.id)?'♥ Выбрано':'♡ Хочу сюда')+'</button>'+
-          '<a href="https://yandex.ru/maps/?text='+enc(p.q)+'" target="_blank" rel="noopener">Яндекс Карты ↗</a>'+'</div></div></article>';
+          '<a href="https://www.google.com/maps/search/?api=1&query='+enc(p.q)+'" target="_blank" rel="noopener">Google Карты ↗</a>'+'</div></div></article>';
       }).join('')+'</div>';
   }).join('')||'<p class="panel">По этим условиям ничего не найдено. Измените фильтры.</p>';
   $('resultCount').textContent='Показано '+count+' из '+all.length+'. Выбрано '+fav.size+'.';
